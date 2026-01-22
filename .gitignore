@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.DS_Store
+*.log
+*.tmp
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+friend-photo-stream/

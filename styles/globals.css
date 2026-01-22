@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #e7f2ef;
+  --foreground: #19183b;
+  --card: #e7f2ef;
+  --card-foreground: #19183b;
+  --popover: #e7f2ef;
+  --popover-foreground: #19183b;
+  --primary: #19183b;
+  --primary-foreground: #e7f2ef;
+  --secondary: #a1c2bd;
+  --secondary-foreground: #19183b;
+  --muted: #d5e4df;
+  --muted-foreground: #3a3b63;
+  --accent: #708993;
+  --accent-foreground: #e7f2ef;
+  --destructive: #c0392b;
+  --destructive-foreground: #fbe9e7;
+  --border: #c1d4d0;
+  --input: #c1d4d0;
+  --ring: #708993;
+  --chart-1: #19183b;
+  --chart-2: #708993;
+  --chart-3: #a1c2bd;
+  --chart-4: #e7f2ef;
+  --chart-5: #3a3b63;
+  --radius: 0.625rem;
+  --sidebar: #e7f2ef;
+  --sidebar-foreground: #19183b;
+  --sidebar-primary: #19183b;
+  --sidebar-primary-foreground: #e7f2ef;
+  --sidebar-accent: #a1c2bd;
+  --sidebar-accent-foreground: #19183b;
+  --sidebar-border: #c1d4d0;
+  --sidebar-ring: #708993;
+}
+
+.dark {
+  --background: #19183b;
+  --foreground: #e7f2ef;
+  --card: #22224a;
+  --card-foreground: #e7f2ef;
+  --popover: #22224a;
+  --popover-foreground: #e7f2ef;
+  --primary: #a1c2bd;
+  --primary-foreground: #19183b;
+  --secondary: #708993;
+  --secondary-foreground: #e7f2ef;
+  --muted: #2b2c58;
+  --muted-foreground: #a1c2bd;
+  --accent: #a1c2bd;
+  --accent-foreground: #19183b;
+  --destructive: #f05b5b;
+  --destructive-foreground: #19183b;
+  --border: #3a3b63;
+  --input: #3a3b63;
+  --ring: #a1c2bd;
+  --chart-1: #a1c2bd;
+  --chart-2: #708993;
+  --chart-3: #e7f2ef;
+  --chart-4: #3a3b63;
+  --chart-5: #19183b;
+  --sidebar: #1f1f46;
+  --sidebar-foreground: #e7f2ef;
+  --sidebar-primary: #a1c2bd;
+  --sidebar-primary-foreground: #19183b;
+  --sidebar-accent: #708993;
+  --sidebar-accent-foreground: #e7f2ef;
+  --sidebar-border: #3a3b63;
+  --sidebar-ring: #a1c2bd;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button,
+  [type="button"],
+  [type="submit"],
+  [role="button"],
+  a {
+    @apply cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
